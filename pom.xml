@@ -20,11 +20,11 @@ https://maven.apache.org/xsd/maven-4.0.0.xsd">
         <module>config-server</module>
         <module>discovery-server</module>
         <module>api-gateway</module>
-        <module>auth</module>
-        <module>wallet</module>
-        <module>order</module>
-        <module>payment</module>
-        <module>notification</module>
+        <module>auth-service</module>
+        <module>wallet-service</module>
+        <module>order-service</module>
+        <module>payment-service</module>
+        <module>notification-service</module>
     </modules>
     <properties>
         <java.version>21</java.version>
