@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="PayFlow: all" type="CompoundRunConfigurationType">
+    <toRun name="infra" type="ShConfigurationType" />
+    <toRun name="config-server" type="ShConfigurationType" />
+    <toRun name="discovery-server" type="ShConfigurationType" />
+    <toRun name="auth-service" type="ShConfigurationType" />
+    <toRun name="wallet-service" type="ShConfigurationType" />
+    <toRun name="order-service" type="ShConfigurationType" />
+    <toRun name="payment-service" type="ShConfigurationType" />
+    <toRun name="notification-service" type="ShConfigurationType" />
+    <toRun name="api-gateway" type="ShConfigurationType" />
+    <method v="2" />
+  </configuration>
+</component>
