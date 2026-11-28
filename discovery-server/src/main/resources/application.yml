@@ -1,1 +1,16 @@
-spring.application.name=discovery-server
+server:
+  port: 8761
+
+spring:
+  application:
+    name: discovery-server
+
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    register-with-eureka: false # a single server does not register with itself
+    fetch-registry: false
+  server:
+    enable-self-preservation: false # local dev only: evict dead instances quickly
+    eviction-interval-timer-in-ms: 5000

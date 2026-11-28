@@ -1,1 +1,5 @@
-spring.application.name=api-gateway
+spring:
+  application:
+    name: api-gateway
+  config:
+    import: "configserver:http://localhost:8888"
